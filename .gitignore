@@ -1,0 +1,12 @@
+.env
+__pycache__/
+*.pyc
+chroma_db/*
+!chroma_db/.gitkeep
+data/*
+!data/.gitkeep
+.venv/
+venv/
+*.egg-info/
+dist/
+build/
